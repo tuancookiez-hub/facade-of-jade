@@ -169,3 +169,7 @@ Watch the Drama Engine panel change after each line.
 ## Built during Build Small Hackathon
 
 Built for the June 2026 Build Small Hackathon as a small, playable AI drama game with a custom UI, Modal inference, small-model runtime, LoRA evidence, trace sharing, and a Façade-inspired drama manager.
+
+## Support
+
+<a href="https://ko-fi.com/tuandev"><img src="https://raw.githubusercontent.com/tuancookiez-hub/.github/main/assets/kofi.png" width="640" alt="Buy me a coffee: scan the code or click to open ko-fi.com/tuandev"></a>
